@@ -15,6 +15,7 @@ import { aboutField } from "./fields/AboutField";
 import { bgmField } from "./fields/BgmField";
 import { spoofField } from "./fields/SpoofField";
 import { themeField } from "./fields/ThemeField";
+import { UwuifyField } from "./fields/UwuifyField";
 import { versionField } from "./fields/VersionField";
 
 export class CustomSectionMod {
@@ -30,7 +31,7 @@ export class CustomSectionMod {
         }
 
         const title = this.title();
-        const rows = Rows.new().gap(20).children([title, spoofField(), versionField(), themeField(), bgmField(), aboutField()]);
+        const rows = Rows.new().gap(20).children([title, spoofField(), versionField(), themeField(), UwuifyField(), bgmField(), aboutField()]);
 
         const section = CustomSection.new().content(rows).validate();
 
