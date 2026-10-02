@@ -31,9 +31,10 @@ For announcements and support join our community in Discord: [SonolusReverse Dis
 
 - **Custom Settings Section**
 - **VIP + Themes spoof**: Client-side unlock of VIP _(removes ads)_ and all themes _(including exclusives)_. **Requires logged-in account**
-- **Version Spoof**: Override the version used by the client compatibility checks
+- **Version Spoof**: Override the version used by the client compatibility checks.
+- **UwUify**: Make your game UwUified!
 - **Custom Themes**: Create your own themes in JSON format! See our [wiki](https://github.com/repinek/SonolusReverse/wiki)
-- **Custom UI BGM**: Change UI Background Music to own!
+- **Custom UI BGM**: Change the UI background music to your own!
 
 ##### Planned:
 
@@ -68,3 +69,4 @@ See the [LICENSE](LICENSE) file for details.
 - [frida-il2cpp-bridge Wiki](https://github.com/vfsfitvnm/frida-il2cpp-bridge/wiki) - Specific API for the IL2CPP used in this project.
 - [fallguys-frida-modmenu](https://github.com/repinek/fallguys-frida-modmenu) - Some Code and architecture adapted from my earlier Frida project.
 - [Gene Brawl](https://github.com/RomashkaTea/genebrawl-public) - Some code and architecture adapted from Gene Brawl.
+- [Untitled Charts](https://github.com/UntitledCharts/uc-sonoserver) - UwUify logic.
