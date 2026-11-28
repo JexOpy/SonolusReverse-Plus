@@ -2,10 +2,6 @@
     "ui": {
         "title": "SonolusReverse v{0}",
         "title_dev": "SonolusReverse v{0} (build {1}) - {2} ({3})",
-        "spoof": {
-            "title": "VIP and Themes Spoof",
-            "description": "Client-side spoof of VIP and owned themes. You need to re-open settings to update owned Themes and VIP."
-        },
         "version_check": {
             "title": "Disable App Version check",
             "description": "Disables the client compatibility check when connecting to custom servers.\n\nMay cause unexpected behaviour, such as preventing replay uploads to custom servers."

@@ -14,7 +14,6 @@ Mostly for developers and me, so I don't forgetting things.
 - [ ] Monet theme on Android
     - very pain with Java, we **CANNOT** use frida-java-bridge, so there's Unity Java API.  
       I only managed to get a main color, so we can generate others using math
-- [ ] Spoof themes and Vip without account (offline)
 - [ ] Fix Theme button
     - Hook action from other settings tab  
       We had this in the past, you can see commits before global refactor
