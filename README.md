@@ -26,7 +26,7 @@ For announcements and support, join our community on Discord: [SonolusReverse Di
 - **UwUify**: Make your game UwUified!
 - **Custom Themes**: Create your own themes in JSON format! See our [wiki](https://github.com/JexOpy/SonolusReverse-Plus/wiki)
 - **Custom UI BGM**: Change the UI background music to your own!
-- **Video Background**: Play custom video backgrounds during gameplay and replays, with playlist/level library management and playback speed sync.
+- **Video Background**: Play custom video backgrounds during gameplay and replays.
 
 ##### Planned:
 
