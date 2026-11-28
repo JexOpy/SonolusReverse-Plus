@@ -16,6 +16,7 @@ import { bgmField } from "./fields/BgmField";
 import { themeField } from "./fields/ThemeField";
 import { UwuifyField } from "./fields/UwuifyField";
 import { versionField } from "./fields/VersionField";
+import { videoBgLibraryField } from "./fields/VideoBackgroundField";
 
 export class CustomSectionMod {
     private static readonly SECTION_ICON_NAME: string = "IconStar";
@@ -30,7 +31,7 @@ export class CustomSectionMod {
         }
 
         const title = this.title();
-        const rows = Rows.new().gap(20).children([title, versionField(), themeField(), UwuifyField(), bgmField(), aboutField()]);
+        const rows = Rows.new().gap(20).children([title, versionField(), themeField(), UwuifyField(), bgmField(), videoBgLibraryField(), aboutField()]);
 
         const section = CustomSection.new().content(rows).validate();
 
