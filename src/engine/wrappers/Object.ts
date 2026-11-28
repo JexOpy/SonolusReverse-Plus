@@ -42,4 +42,11 @@ export class UEObject {
     static getInstanceID(object: Il2Cpp.Object): number {
         return object.method<number>("GetInstanceID").invoke();
     }
+
+    /** Destroys a UnityEngine.Object (e.g. dynamically created Texture2D) */
+    static destroy(object: Il2Cpp.Object): void {
+        if (!object.isNull()) {
+            this.class.method<void>("Destroy", 1).invoke(object);
+        }
+    }
 }
