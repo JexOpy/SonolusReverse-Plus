@@ -10,6 +10,7 @@ import { TitleLabel } from "./mod/features/TitleLabel";
 import { UpdateChecker } from "./mod/features/UpdateChecker";
 import { Uwuify } from "./mod/features/Uwuify";
 import { VersionCheck } from "./mod/features/VersionCheck";
+import { VideoBackground } from "./mod/features/VideoBackground";
 import { I18n } from "./mod/i18n/I18n";
 import { I18nHook } from "./sonolus/I18nHook";
 import { SectionsHook } from "./sonolus/routes/SectionsHook";
@@ -53,6 +54,7 @@ function initMod(): void {
     I18n.init();
     CustomThemes.init();
     CustomBgm.init();
+    VideoBackground.init();
     Uwuify.init();
     UpdateChecker.checkVersion();
 }
